@@ -10,12 +10,12 @@ function Product() {
     <div class="products">
 
       <div class="box">
-        <img src={one} alt="fogg image"></img>
+        <img src={one} alt="fogg"></img>
           <p>Fogg Wood Extreme, Eau De Parfum, Long-lasting Perfume, 100ml</p>
       </div>
 
       <div class="box">
-        <img src={two} alt="fogg image"></img>
+        <img src={two} alt="fogg"></img>
           <p>Fogg Wood Extreme, Eau De Parfum, Long-lasting Perfume, 100ml</p>
       </div>
 
